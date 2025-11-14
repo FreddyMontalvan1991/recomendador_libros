@@ -17,7 +17,7 @@ k = st.sidebar.slider("Cantidad de recomendaciones (k)", 1, 20, 5)
 
 if mode == "Usar API FastAPI":
     #base_url = st.sidebar.text_input("URL de la API", value="https://bookrec-api-ja35.onrender.com")
-    base_url = st.sidebar.text_input("URL de la API", value="https://recomendador-libros-2.onrender.com")
+    base_url = st.sidebar.text_input("URL de la API", value="https://recomendador-libros-3.onrender.com")
 
 else:
     model_dir = st.sidebar.text_input("Carpeta de modelos", value="models")
